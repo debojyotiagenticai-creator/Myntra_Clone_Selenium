@@ -1,0 +1,9 @@
+/Users/debojyotimallick/Projects/Selenium_Script_Myntra_Clone/src/main/java/com/myntra/config/Config.java
+/Users/debojyotimallick/Projects/Selenium_Script_Myntra_Clone/src/main/java/com/myntra/pages/BasePage.java
+/Users/debojyotimallick/Projects/Selenium_Script_Myntra_Clone/src/main/java/com/myntra/pages/CartPage.java
+/Users/debojyotimallick/Projects/Selenium_Script_Myntra_Clone/src/main/java/com/myntra/pages/CheckoutPage.java
+/Users/debojyotimallick/Projects/Selenium_Script_Myntra_Clone/src/main/java/com/myntra/pages/HomePage.java
+/Users/debojyotimallick/Projects/Selenium_Script_Myntra_Clone/src/main/java/com/myntra/pages/LoginPage.java
+/Users/debojyotimallick/Projects/Selenium_Script_Myntra_Clone/src/main/java/com/myntra/pages/ProductPage.java
+/Users/debojyotimallick/Projects/Selenium_Script_Myntra_Clone/src/main/java/com/myntra/pages/SearchResultsPage.java
+/Users/debojyotimallick/Projects/Selenium_Script_Myntra_Clone/src/main/java/com/myntra/utils/DriverManager.java

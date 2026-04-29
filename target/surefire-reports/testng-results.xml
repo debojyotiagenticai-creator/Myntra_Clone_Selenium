@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-29T12:34:09 IST" name="Myntra Clone – Automation Suite" finished-at="2026-04-29T12:34:16 IST" duration-ms="7149">
+    <groups>
+    </groups>
+    <test started-at="2026-04-29T12:34:09 IST" name="E2E Checkout with COD" finished-at="2026-04-29T12:34:16 IST" duration-ms="7149">
+      <class name="com.myntra.tests.MyntraCheckoutTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myntra.tests.MyntraCheckoutTest@d706f19]" started-at="2026-04-29T12:34:09 IST" name="setUp" finished-at="2026-04-29T12:34:13 IST" duration-ms="3786" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCheckoutWithCOD()[pri:0, instance:com.myntra.tests.MyntraCheckoutTest@d706f19]" started-at="2026-04-29T12:34:13 IST" name="testCheckoutWithCOD" description="Login, add Diesel Multi-Dial Fashion Watch to cart, and checkout with COD" finished-at="2026-04-29T12:34:15 IST" duration-ms="2235" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutWithCOD -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myntra.tests.MyntraCheckoutTest@d706f19]" started-at="2026-04-29T12:34:15 IST" name="tearDown" finished-at="2026-04-29T12:34:16 IST" duration-ms="1113" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.myntra.tests.MyntraCheckoutTest -->
+    </test> <!-- E2E Checkout with COD -->
+  </suite> <!-- Myntra Clone – Automation Suite -->
+</testng-results>
